@@ -1,0 +1,29 @@
+.mycontainer{
+    text-align: center;
+    font-size: 40px;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+    padding-bottom: 150px;
+}
+
+body{
+    background-color: blueviolet;
+}
+
+/* Increases the size of all input boxes and the button */
+input,button {
+  padding: 15px; /* Adjust padding to control the height of the boxes */
+  margin-bottom: 10px;
+  font-size: 16px; /* Adjust font size for better readability */
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  width: 300px;
+}
+button{
+    width: 100px;
+    background-color: yellow;
+}
+
+.result{
+    font-size: 30px;
+}

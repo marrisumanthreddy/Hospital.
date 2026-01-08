@@ -25,3 +25,10 @@ if(bmi < 18.5){
 
 form.querySelector("#result").textContent =`${name}, You are ${result}`;
   })
+   
+//below code is reset the form 
+document.querySelector("#Reset").addEventListener("click",function (e) {
+    bmiForm.reset();
+    document.querySelector("#result").textContent= ``;
+
+})

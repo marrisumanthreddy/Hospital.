@@ -27,3 +27,10 @@ button{
 .result{
     font-size: 30px;
 }
+    .social-icons{
+        padding-top: 100px;
+    }
+
+.social-icon-img{
+    padding: 10px;
+}

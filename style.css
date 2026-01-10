@@ -21,29 +21,27 @@ input,button {
 button{
     width: 170px;
     background-color: yellow;
-}
+      }
 
 .result{
     font-size: 30px;
-}
+    padding-left: 30px;
+  }
     .social-icons{
-        padding-top: 100px;
+        padding-top: 70px;
     }
 
 .social-icon-img{
-    padding-left: 55px;
+    padding-left: 50px;
     width: 40px;
-}
+    }
 
 .mydiv{ 
-
    padding-left: 470px;
-
-}
+   }
 
 .contact{
-    padding-top: 10px;
-    padding-bottom: 120px;
+    padding-top: 7px;
+    padding-bottom: 80px;
     color:yellow;
-    
-}
+    }
